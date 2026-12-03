@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Docs: document the versioned application release-note feed, cumulative update
+  notes, and retry/publication-baseline contract supplied by the main release tooling.
+
 - Client-side release-metadata validation hardened (roadmap ID-0475): `update.sh`'s `validate_version_doc` previously checked only that `version`/`channels` existed — a signed-but-schema-breaking doc (missing `release_date`, non-semver channel version, non-object channel entry) still reached the resolver, EOL gate, and min_from gate. The inline check now mirrors `version.schema.json`'s load-bearing rules for every field the updater consumes: required keys (`version` semver, `release_date` date, `changelog` array), each `channels.*` entry an object with semver `version`, and `releases.*.{support_until,min_from}` shape-checked. The publish-side gate (`release.yml` → `scripts/validate-version.py` full-schema check) is unchanged — this closes the client half of the contract.
 
 - Root-updater eval surface closed (roadmap ID-0176): every embedded python in `update.sh` now takes data only via argv/stdin — the three double-quoted `python3 -c "…"` bodies (the only spellings where a future `$` could interpolate into code run as root) were normalized to single-quoted bodies, and `tests/test_no_python_eval.sh` is the CI guard: it bans `eval`, double-quoted `-c` bodies, and unquoted heredocs so string-eval can never regress.

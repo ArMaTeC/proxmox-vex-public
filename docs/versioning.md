@@ -14,6 +14,26 @@
   guide and a `min_from`/`via` path so the updater walks you through
   intermediate releases rather than jumping the gap.
 
+## Application release-note history
+
+The main application's release workflow generates `release_notes` from its
+canonical `CHANGELOG.md`: an array of `{version, date, changes}` records, newest
+first. It excludes generic build messages from `changes` but retains empty
+historical release records. The public feed keeps its existing object-shaped
+`changelog` (including distribution-tooling entries); application entries are
+version-prefixed and marked `component: "app"` for older readers.
+
+App update checks use the history to show all notes newer than the installed
+version through the offered version, not just the latest build's notes. Legacy
+feeds without `release_notes` still display their string/object changelog entries.
+This does not change the shell updater's apply or signature-verification behavior.
+
+Publication validates meaningful notes against the last successfully pushed
+public version. A failed build or push is not a publication: the main pipeline
+reuses its prepared version on retry. Local-only note regeneration does not
+publish or re-sign this repository's metadata. These changes take effect when
+the updated main release tooling next publishes the feed.
+
 ## Channels and cadence
 
 | Channel | Cadence | Audience |
