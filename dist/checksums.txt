@@ -1,2 +1,2 @@
-0896544f47f8d4bd4cf37fbfcdb38251a0fad0f99ac9b6f8d8ada42a3595793f  ProxmoxVEx-1.2.735.tar.gz
-0896544f47f8d4bd4cf37fbfcdb38251a0fad0f99ac9b6f8d8ada42a3595793f  ProxmoxVEx-latest.tar.gz
+f0c998729fd5b5c2c16dcdb4ff4aed586d271e24e11f5d06c0d7e4c94898d79d  ProxmoxVEx-1.2.736.tar.gz
+f0c998729fd5b5c2c16dcdb4ff4aed586d271e24e11f5d06c0d7e4c94898d79d  ProxmoxVEx-latest.tar.gz
