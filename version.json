@@ -1,8 +1,14 @@
 {
-  "version": "1.2.738",
+  "version": "1.2.739",
   "build": "2026.12.18",
   "release_date": "2026-12-18",
   "changelog": [
+    {
+      "type": "chore",
+      "component": "release",
+      "breaking": false,
+      "text": "Release 1.2.739 (2026.12.18)"
+    },
     {
       "type": "chore",
       "component": "release",
@@ -314,6 +320,12 @@
       "component": "dist",
       "breaking": false,
       "text": "1.2.472 (2026-09-17) - Fix API token persistence and idempotent custom_scripts migration"
+    },
+    {
+      "type": "chore",
+      "component": "app",
+      "breaking": false,
+      "text": "1.2.739 (2026-12-18) - Release tooling: release-note validation is now idempotent after a\n  successful publication. When the local version matches the public baseline,\n  check/sync validates the meaningful notes belonging to that release instead\n  of requiring impossible newer notes, so rerunning the update-sync pipeline no\n  longer fails purely because the release was already published. Empty and\n  generic-only releases remain rejected."
     },
     {
       "type": "chore",
@@ -7219,7 +7231,7 @@
   "min_python": "3.14",
   "download_url": "https://github.com/ArMaTeC/proxmox-vex-public",
   "docs_url": "https://proxmoxvex.com/docs",
-  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.738.tar.gz",
+  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.739.tar.gz",
   "update_files": [
     "Dockerfile",
     "LICENSE",
@@ -8680,8 +8692,15 @@
     "x86_64",
     "aarch64"
   ],
-  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.738",
+  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.739",
   "release_notes": [
+    {
+      "version": "1.2.739",
+      "date": "2026-12-18",
+      "changes": [
+        "Release tooling: release-note validation is now idempotent after a\n  successful publication. When the local version matches the public baseline,\n  check/sync validates the meaningful notes belonging to that release instead\n  of requiring impossible newer notes, so rerunning the update-sync pipeline no\n  longer fails purely because the release was already published. Empty and\n  generic-only releases remain rejected."
+      ]
+    },
     {
       "version": "1.2.738",
       "date": "2026-12-18",
