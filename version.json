@@ -1,8 +1,14 @@
 {
-  "version": "1.2.737",
-  "build": "2026.12.03",
-  "release_date": "2026-12-03",
+  "version": "1.2.738",
+  "build": "2026.12.18",
+  "release_date": "2026-12-18",
   "changelog": [
+    {
+      "type": "chore",
+      "component": "release",
+      "breaking": false,
+      "text": "Release 1.2.738 (2026.12.18)"
+    },
     {
       "type": "chore",
       "component": "release",
@@ -308,6 +314,12 @@
       "component": "dist",
       "breaking": false,
       "text": "1.2.472 (2026-09-17) - Fix API token persistence and idempotent custom_scripts migration"
+    },
+    {
+      "type": "chore",
+      "component": "app",
+      "breaking": false,
+      "text": "1.2.738 (2026-12-18) - Cluster authentication self-healing: a stored Proxmox API token rejected\n  with 401/403 is now forgotten, password authentication is used once to\n  provision a fresh replacement, direct token failures are counted once rather\n  than retried across every fallback host, and ordinary ticket-expiry 401\n  responses no longer extend the authentication circuit breaker. Regression\n  coverage added."
     },
     {
       "type": "chore",
@@ -7207,7 +7219,7 @@
   "min_python": "3.14",
   "download_url": "https://github.com/ArMaTeC/proxmox-vex-public",
   "docs_url": "https://proxmoxvex.com/docs",
-  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.737.tar.gz",
+  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.738.tar.gz",
   "update_files": [
     "Dockerfile",
     "LICENSE",
@@ -8668,8 +8680,15 @@
     "x86_64",
     "aarch64"
   ],
-  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.737",
+  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.738",
   "release_notes": [
+    {
+      "version": "1.2.738",
+      "date": "2026-12-18",
+      "changes": [
+        "Cluster authentication self-healing: a stored Proxmox API token rejected\n  with 401/403 is now forgotten, password authentication is used once to\n  provision a fresh replacement, direct token failures are counted once rather\n  than retried across every fallback host, and ordinary ticket-expiry 401\n  responses no longer extend the authentication circuit breaker. Regression\n  coverage added."
+      ]
+    },
     {
       "version": "1.2.737",
       "date": "2026-12-03",
