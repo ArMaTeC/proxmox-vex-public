@@ -41,6 +41,18 @@ aborts the update. Check a downloaded archive yourself without updating:
 cd dist && sha256sum -c checksums.txt
 ```
 
+## Release immutability
+
+Versioned artifacts (`ProxmoxVEx-<version>.tar.gz`) are immutable. The
+publisher's post-publication retry path rebuilds a deterministic candidate
+and compares its semantic payload with the already-published artifact. If the
+payload differs, publication fails instead of replacing bits you may already
+have verified; if it is identical, the existing artifact, signatures, and
+transparency-log entries are kept and the retry is a no-op. Only the
+`ProxmoxVEx-latest.tar.gz` compatibility copy moves with a new release — the
+versioned artifact named in `version.json` remains the stable object to pin,
+checksum, and verify.
+
 ## 3. SLSA provenance
 
 Each release carries a `multiple.intoto.jsonl` provenance asset minted by

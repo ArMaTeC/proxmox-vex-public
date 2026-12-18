@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs: document immutable versioned release artifacts and idempotent
+  post-publication sync retries — identical rebuilds keep the original
+  artifact/signatures/transparency rows, while payload mutations are refused
+  instead of replacing an already-published release.
+
 - Docs: document the versioned application release-note feed, cumulative update
   notes, and retry/publication-baseline contract supplied by the main release tooling.
 
