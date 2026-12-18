@@ -85,3 +85,5 @@
 {"version":"1.2.738","artifact":"ProxmoxVEx-latest.tar.gz","sha256":"ca14f6d17e4d9a5d15bdde79a2126e84339a357dcdc0fcb930f0005e1f197c23","ts":"2026-12-18T21:31:31Z"}
 {"version":"1.2.739","artifact":"ProxmoxVEx-1.2.739.tar.gz","sha256":"ee10f6a4dddc211ef998aa865391eb13f2c17612438e5dbe4f6bf701e9fc23ff","ts":"2026-12-18T22:31:05Z"}
 {"version":"1.2.739","artifact":"ProxmoxVEx-latest.tar.gz","sha256":"ee10f6a4dddc211ef998aa865391eb13f2c17612438e5dbe4f6bf701e9fc23ff","ts":"2026-12-18T22:31:05Z"}
+{"version":"1.2.740","artifact":"ProxmoxVEx-1.2.740.tar.gz","sha256":"be4ccbbb1a27f87164fdb1393fb3ebe835be1f695f629c313320f687085759f5","ts":"2026-12-18T23:00:44Z"}
+{"version":"1.2.740","artifact":"ProxmoxVEx-latest.tar.gz","sha256":"be4ccbbb1a27f87164fdb1393fb3ebe835be1f695f629c313320f687085759f5","ts":"2026-12-18T23:00:44Z"}

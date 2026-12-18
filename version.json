@@ -1,8 +1,14 @@
 {
-  "version": "1.2.739",
+  "version": "1.2.740",
   "build": "2026.12.18",
   "release_date": "2026-12-18",
   "changelog": [
+    {
+      "type": "chore",
+      "component": "release",
+      "breaking": false,
+      "text": "Release 1.2.740 (2026.12.18)"
+    },
     {
       "type": "chore",
       "component": "release",
@@ -320,6 +326,12 @@
       "component": "dist",
       "breaking": false,
       "text": "1.2.472 (2026-09-17) - Fix API token persistence and idempotent custom_scripts migration"
+    },
+    {
+      "type": "chore",
+      "component": "app",
+      "breaking": false,
+      "text": "1.2.740 (2026-12-18) - Pipeline safety: the temporary licensing service used by post-deploy tests\n  now runs on a dynamically allocated loopback port with an isolated per-run\n  SQLite database and fixture seed data. It no longer kills the persistent demo\n  licensing service on port 8002 or inherits the production licensing database\n  DSN from the sibling repository environment."
     },
     {
       "type": "chore",
@@ -7231,7 +7243,7 @@
   "min_python": "3.14",
   "download_url": "https://github.com/ArMaTeC/proxmox-vex-public",
   "docs_url": "https://proxmoxvex.com/docs",
-  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.739.tar.gz",
+  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.740.tar.gz",
   "update_files": [
     "Dockerfile",
     "LICENSE",
@@ -8692,8 +8704,15 @@
     "x86_64",
     "aarch64"
   ],
-  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.739",
+  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.740",
   "release_notes": [
+    {
+      "version": "1.2.740",
+      "date": "2026-12-18",
+      "changes": [
+        "Pipeline safety: the temporary licensing service used by post-deploy tests\n  now runs on a dynamically allocated loopback port with an isolated per-run\n  SQLite database and fixture seed data. It no longer kills the persistent demo\n  licensing service on port 8002 or inherits the production licensing database\n  DSN from the sibling repository environment."
+      ]
+    },
     {
       "version": "1.2.739",
       "date": "2026-12-18",
