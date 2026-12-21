@@ -1,8 +1,14 @@
 {
-  "version": "1.2.741",
-  "build": "2026.12.18",
-  "release_date": "2026-12-18",
+  "version": "1.2.742",
+  "build": "2026.12.21",
+  "release_date": "2026-12-21",
   "changelog": [
+    {
+      "type": "chore",
+      "component": "release",
+      "breaking": false,
+      "text": "Release 1.2.742 (2026.12.21)"
+    },
     {
       "type": "chore",
       "component": "release",
@@ -338,6 +344,24 @@
       "component": "dist",
       "breaking": false,
       "text": "1.2.472 (2026-09-17) - Fix API token persistence and idempotent custom_scripts migration"
+    },
+    {
+      "type": "chore",
+      "component": "app",
+      "breaking": false,
+      "text": "1.2.742 (2026-12-21) - **Updates:** Fixed a `TypeError` crash on Docker self-update completion (`_emit(\"done\", ...)`), aligned `settings_modal.js` with the flattened `/api/ProxmoxVEx/update/feed` SSE payload, reused `ProxmoxVEx.updater.checker.update_notes()` and `parse_version()` in `check_ProxmoxVEx_update()` and `get_ProxmoxVEx_changelog()`, and fixed `parse_version()` handling of `v`-prefixed and pre-release versions."
+    },
+    {
+      "type": "chore",
+      "component": "app",
+      "breaking": false,
+      "text": "1.2.742 (2026-12-21) - **Docker updater & packaging:** Added compose rollback on healthcheck failure, optional `archive_sha256` verification and stricter tar extraction checks, negative/oversized `Content-Length` rejection, and container runtime attribute preservation in `_recreate_standalone()`. Scoped `sudoers.d/ProxmoxVEx` in `Dockerfile` to `disk-usage-explorer/priv_scan.py`, fixed the split-ISO `.part` glob, kept `*.sh` executable bits, mounted `/app/backups`, and parameterized Compose PostgreSQL credentials."
+    },
+    {
+      "type": "chore",
+      "component": "app",
+      "breaking": false,
+      "text": "1.2.742 (2026-12-21) - **API & build hygiene:** Removed shadowed duplicate route registrations (`history.py`, `nodes.py`, `static_files.py`, `mirror.py`), required auth on JS sourcemaps, replaced a hardcoded German HA message with English, added a CSS registration guard and `ui-states.css` dev-mode parity in `web/Dev/build.sh`, and defaulted `min_python` to `\"3.14\"`."
     },
     {
       "type": "chore",
@@ -7261,7 +7285,7 @@
   "min_python": "3.14",
   "download_url": "https://github.com/ArMaTeC/proxmox-vex-public",
   "docs_url": "https://proxmoxvex.com/docs",
-  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.741.tar.gz",
+  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.742.tar.gz",
   "update_files": [
     "Dockerfile",
     "LICENSE",
@@ -8722,8 +8746,17 @@
     "x86_64",
     "aarch64"
   ],
-  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.741",
+  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.742",
   "release_notes": [
+    {
+      "version": "1.2.742",
+      "date": "2026-12-21",
+      "changes": [
+        "**Updates:** Fixed a `TypeError` crash on Docker self-update completion (`_emit(\"done\", ...)`), aligned `settings_modal.js` with the flattened `/api/ProxmoxVEx/update/feed` SSE payload, reused `ProxmoxVEx.updater.checker.update_notes()` and `parse_version()` in `check_ProxmoxVEx_update()` and `get_ProxmoxVEx_changelog()`, and fixed `parse_version()` handling of `v`-prefixed and pre-release versions.",
+        "**Docker updater & packaging:** Added compose rollback on healthcheck failure, optional `archive_sha256` verification and stricter tar extraction checks, negative/oversized `Content-Length` rejection, and container runtime attribute preservation in `_recreate_standalone()`. Scoped `sudoers.d/ProxmoxVEx` in `Dockerfile` to `disk-usage-explorer/priv_scan.py`, fixed the split-ISO `.part` glob, kept `*.sh` executable bits, mounted `/app/backups`, and parameterized Compose PostgreSQL credentials.",
+        "**API & build hygiene:** Removed shadowed duplicate route registrations (`history.py`, `nodes.py`, `static_files.py`, `mirror.py`), required auth on JS sourcemaps, replaced a hardcoded German HA message with English, added a CSS registration guard and `ui-states.css` dev-mode parity in `web/Dev/build.sh`, and defaulted `min_python` to `\"3.14\"`."
+      ]
+    },
     {
       "version": "1.2.741",
       "date": "2026-12-18",
