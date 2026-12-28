@@ -1,8 +1,14 @@
 {
-  "version": "1.2.744",
+  "version": "1.2.745",
   "build": "2026.12.28",
   "release_date": "2026-12-28",
   "changelog": [
+    {
+      "type": "chore",
+      "component": "release",
+      "breaking": false,
+      "text": "Release 1.2.745 (2026.12.28)"
+    },
     {
       "type": "chore",
       "component": "release",
@@ -356,6 +362,12 @@
       "component": "dist",
       "breaking": false,
       "text": "1.2.472 (2026-09-17) - Fix API token persistence and idempotent custom_scripts migration"
+    },
+    {
+      "type": "chore",
+      "component": "app",
+      "breaking": false,
+      "text": "1.2.745 (2026-12-28) - **CVE scanner:** FreeBSD/DragonFly QEMU guests (OPNsense, pfSense, vanilla FreeBSD) are now scanned instead of failing with `QEMU guest agent is not running` / `guest-exec \u2026 got timeout`. Root cause: FreeBSD's virtio-console corrupts host\u2192guest qmp frames larger than ~2 KiB \u2014 the raw ~2.4 KB scan script wedged the agent channel on every scan \u2014 so the probe is now shipped gzip+base64 compressed and decoded inside the guest, keeping the exec payload well under the frame limit. CVEs for BSD guests are matched against the vuxml database via the guest's own offline `pkg audit` (OPNsense refreshes the db daily by cron); a fully patched guest is explicitly distinguished from a missing CVE tool."
     },
     {
       "type": "chore",
@@ -7315,7 +7327,7 @@
   "min_python": "3.14",
   "download_url": "https://github.com/ArMaTeC/proxmox-vex-public",
   "docs_url": "https://proxmoxvex.com/docs",
-  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.744.tar.gz",
+  "update_archive": "https://proxmoxvex.com/downloads/ProxmoxVEx-1.2.745.tar.gz",
   "update_files": [
     "Dockerfile",
     "LICENSE",
@@ -8777,8 +8789,15 @@
     "x86_64",
     "aarch64"
   ],
-  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.744",
+  "docker_image": "ghcr.io/armatec/proxmox-vex-public:1.2.745",
   "release_notes": [
+    {
+      "version": "1.2.745",
+      "date": "2026-12-28",
+      "changes": [
+        "**CVE scanner:** FreeBSD/DragonFly QEMU guests (OPNsense, pfSense, vanilla FreeBSD) are now scanned instead of failing with `QEMU guest agent is not running` / `guest-exec \u2026 got timeout`. Root cause: FreeBSD's virtio-console corrupts host\u2192guest qmp frames larger than ~2 KiB \u2014 the raw ~2.4 KB scan script wedged the agent channel on every scan \u2014 so the probe is now shipped gzip+base64 compressed and decoded inside the guest, keeping the exec payload well under the frame limit. CVEs for BSD guests are matched against the vuxml database via the guest's own offline `pkg audit` (OPNsense refreshes the db daily by cron); a fully patched guest is explicitly distinguished from a missing CVE tool."
+      ]
+    },
     {
       "version": "1.2.744",
       "date": "2026-12-28",
